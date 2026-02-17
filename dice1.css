@@ -1,0 +1,80 @@
+/* Basic Reset & Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #FFF5E1; /* pastel peach */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #FFB3BA; /* pastel pink */
+    margin-bottom: 20px;
+}
+
+/* Dice Container */
+.dice-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px 0;
+}
+
+/* Dice Style */
+.dice {
+    width: 100px;
+    height: 100px;
+    background: #BAFFC9; /* pastel mint */
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    padding: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* Dice Dots */
+.dot {
+    width: 20px;
+    height: 20px;
+    background: #FFDAC1; /* pastel peach */
+    border-radius: 50%;
+    place-self: center;
+}
+
+/* Button */
+button {
+    background: #C7CEEA; /* pastel lavender */
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #A3BFFA;
+    transform: scale(1.05);
+}
+
+/* Message */
+.message {
+    font-size: 18px;
+    color: #6B5B95; /* pastel purple */
+    margin-top: 15px;
+}
+
+/* Dice bounce animation */
+@keyframes bounce {
+    0% { transform: translateY(0) rotate(0deg); }
+    25% { transform: translateY(-30px) rotate(90deg); }
+    50% { transform: translateY(0) rotate(180deg); }
+    75% { transform: translateY(-15px) rotate(270deg); }
+    100% { transform: translateY(0) rotate(360deg); }
+}
